@@ -15,11 +15,11 @@
   "cb_user_1",
   "source",
   "status",
+  "password_set",
   "frappe_user_id",
   "created_on",
   "assigned_roles_count",
   "sb_auth",
-  "new_password",
   "notes"
  ],
  "fields": [
@@ -36,7 +36,7 @@
    "fieldname": "full_name",
    "fieldtype": "Data",
    "label": "Full Name",
-   "reqd": 1,
+   "reqd": 0,
    "in_list_view": 1
   },
   {
@@ -56,7 +56,7 @@
   {
    "fieldname": "source",
    "fieldtype": "Select",
-   "options": "Login Portal\nCreation Page",
+   "options": "Login Portal\nCreation Page\nSystem Auth",
    "default": "Creation Page",
    "label": "Source",
    "in_list_view": 1
@@ -67,6 +67,14 @@
    "options": "Active\nDisabled",
    "default": "Active",
    "label": "Status",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "password_set",
+   "fieldtype": "Check",
+   "default": "0",
+   "label": "Password Set",
+   "read_only": 1,
    "in_list_view": 1
   },
   {
@@ -91,13 +99,7 @@
   {
    "fieldname": "sb_auth",
    "fieldtype": "Section Break",
-   "label": "Account Setup"
-  },
-  {
-   "fieldname": "new_password",
-   "fieldtype": "Password",
-   "label": "Password (for Creation Page)",
-   "description": "Optional password when creating a new login account here. Cleared after creation."
+   "label": "Notes"
   },
   {
    "fieldname": "notes",
@@ -107,7 +109,7 @@
  ],
  "istable": 0,
  "links": [],
- "modified": "2026-12-28 16:30:00.000000",
+ "modified": "2026-12-28 19:00:00.000000",
  "modified_by": "Administrator",
  "module": "Buying Stock Logistics",
  "name": "BS User",

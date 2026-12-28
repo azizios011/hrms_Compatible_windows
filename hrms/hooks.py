@@ -196,6 +196,8 @@ doc_events = {
 	},
 	"User": {
 		"validate": "hrms.overrides.employee_master.update_approver_user_roles",
+		"after_insert": "hrms.custom_modules.setup.on_core_user_sync",
+		"on_update": "hrms.custom_modules.setup.on_core_user_sync",
 		"on_trash": "hrms.hr.doctype.employee_onboarding.employee_onboarding.unlink_deleted_user",
 		"after_rename": "hrms.hr.doctype.employee_onboarding.employee_onboarding.rename_onboarding_user",
 	},

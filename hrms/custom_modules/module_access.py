@@ -83,16 +83,26 @@ def populate_module_rows(doc, scope: str) -> None:
 		)
 
 
+def _resolve_core_user_id(employee_doc) -> str | None:
+	ws_user = getattr(employee_doc, "workspace_user", None)
+	if not ws_user:
+		return None
+	if frappe.db.exists("User", ws_user):
+		return ws_user
+	user_dt = f"{employee_doc.doctype.split(' ', 1)[0]} User"
+	core_id = frappe.db.get_value(user_dt, ws_user, "frappe_user_id") if frappe.db.exists("DocType", user_dt) else None
+	if core_id and frappe.db.exists("User", core_id):
+		return core_id
+	return frappe.db.get_value("User", {"email": ws_user}, "name")
+
+
 def sync_user_module_access(doc, scope: str, base_roles: list[str]) -> None:
 	"""Push checked module access + minimal app role to the linked Frappe User."""
-	if not doc.workspace_user:
-		return
-	if doc.workspace_user in ("Administrator", "Guest"):
-		return
-	if not frappe.db.exists("User", doc.workspace_user):
+	core_user_id = _resolve_core_user_id(doc)
+	if not core_user_id or core_user_id in ("Administrator", "Guest"):
 		return
 
-	core_user = frappe.get_doc("User", doc.workspace_user)
+	core_user = frappe.get_doc("User", core_user_id)
 	checked = {row.module_name for row in (doc.module_access or []) if row.enabled}
 	scoped_all = {m["module_name"] for m in get_allowed_modules_for_scope(scope)}
 
