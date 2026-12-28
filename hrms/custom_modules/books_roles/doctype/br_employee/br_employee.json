@@ -16,6 +16,8 @@
   "joined_on",
   "sb_emp_places",
   "places",
+  "sb_module_access",
+  "module_access",
   "notes"
  ],
  "fields": [
@@ -74,11 +76,23 @@
    "fieldname": "notes",
    "fieldtype": "Small Text",
    "label": "Notes"
+  },
+  {
+   "fieldname": "sb_module_access",
+   "fieldtype": "Section Break",
+   "label": "Allowed Modules (Checkboxes)",
+   "description": "Scoped to books custom modules only."
+  },
+  {
+   "fieldname": "module_access",
+   "fieldtype": "Table",
+   "options": "BR Module Access",
+   "label": "Modules"
   }
  ],
  "istable": 0,
  "links": [],
- "modified": "2026-12-28 16:30:00.000000",
+ "modified": "2026-12-28 18:15:00.000000",
  "modified_by": "Administrator",
  "module": "Books Roles",
  "name": "BR Employee",
