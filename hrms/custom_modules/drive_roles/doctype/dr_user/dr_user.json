@@ -1,0 +1,158 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:email",
+ "creation": "2026-12-28 16:30:00.000000",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "email",
+  "full_name",
+  "first_name",
+  "last_name",
+  "cb_user_1",
+  "source",
+  "status",
+  "frappe_user_id",
+  "created_on",
+  "assigned_roles_count",
+  "sb_auth",
+  "new_password",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "options": "Email",
+   "label": "Email",
+   "reqd": 1,
+   "unique": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "label": "Full Name",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name"
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "Last Name"
+  },
+  {
+   "fieldname": "cb_user_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "source",
+   "fieldtype": "Select",
+   "options": "Login Portal\nCreation Page",
+   "default": "Creation Page",
+   "label": "Source",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "options": "Active\nDisabled",
+   "default": "Active",
+   "label": "Status",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "frappe_user_id",
+   "fieldtype": "Data",
+   "label": "Account ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "created_on",
+   "fieldtype": "Datetime",
+   "label": "Created On",
+   "read_only": 1
+  },
+  {
+   "fieldname": "assigned_roles_count",
+   "fieldtype": "Int",
+   "label": "Assigned Roles",
+   "default": "0",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_auth",
+   "fieldtype": "Section Break",
+   "label": "Account Setup"
+  },
+  {
+   "fieldname": "new_password",
+   "fieldtype": "Password",
+   "label": "Password (for Creation Page)",
+   "description": "Optional password when creating a new login account here. Cleared after creation."
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes"
+  }
+ ],
+ "istable": 0,
+ "links": [],
+ "modified": "2026-12-28 16:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Drive Roles",
+ "name": "DR User",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HR Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HR User",
+   "share": 0,
+   "write": 1
+  }
+ ],
+ "sort_field": "created_on",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "title_field": "full_name"
+}

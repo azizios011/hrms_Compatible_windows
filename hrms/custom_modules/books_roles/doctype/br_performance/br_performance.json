@@ -1,0 +1,144 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:BR-PERF-.####",
+ "creation": "2026-12-28 16:30:00.000000",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "employee",
+  "employee_name",
+  "cb_perf_1",
+  "period_year",
+  "total_changes",
+  "active_days",
+  "sb_heatmap",
+  "activity_heatmap",
+  "day_details",
+  "sb_logs",
+  "activities"
+ ],
+ "fields": [
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "options": "BR Employee",
+   "label": "Employee",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "fetch_from": "employee.employee_name",
+   "label": "Employee Name",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "cb_perf_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "period_year",
+   "fieldtype": "Int",
+   "default": "2026",
+   "label": "Year",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "total_changes",
+   "fieldtype": "Int",
+   "default": "0",
+   "label": "Total Changes",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "active_days",
+   "fieldtype": "Int",
+   "default": "0",
+   "label": "Active Days",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "sb_heatmap",
+   "fieldtype": "Section Break",
+   "label": "Activity Contribution Graph"
+  },
+  {
+   "fieldname": "activity_heatmap",
+   "fieldtype": "HTML",
+   "label": "Activity Heatmap"
+  },
+  {
+   "fieldname": "day_details",
+   "fieldtype": "HTML",
+   "label": "Selected Day Changes"
+  },
+  {
+   "fieldname": "sb_logs",
+   "fieldtype": "Section Break",
+   "label": "Change History"
+  },
+  {
+   "fieldname": "activities",
+   "fieldtype": "Table",
+   "options": "BR Activity Log",
+   "label": "Activity Logs"
+  }
+ ],
+ "istable": 0,
+ "links": [],
+ "modified": "2026-12-28 16:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Books Roles",
+ "name": "BR Performance",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HR Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HR User",
+   "share": 0,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "title_field": "employee_name"
+}

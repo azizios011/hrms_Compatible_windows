@@ -1,0 +1,129 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:BS-EMP-.####",
+ "creation": "2026-12-28 16:30:00.000000",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "employee_name",
+  "workspace_user",
+  "assigned_role",
+  "cb_emp_1",
+  "status",
+  "joined_on",
+  "sb_emp_places",
+  "places",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "label": "Employee Name",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "workspace_user",
+   "fieldtype": "Link",
+   "options": "BS User",
+   "label": "User",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "assigned_role",
+   "fieldtype": "Link",
+   "options": "BS Role",
+   "label": "Assigned Role",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "cb_emp_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "options": "Active\nInactive",
+   "default": "Active",
+   "label": "Status",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "joined_on",
+   "fieldtype": "Date",
+   "default": "Today",
+   "label": "Joined On"
+  },
+  {
+   "fieldname": "sb_emp_places",
+   "fieldtype": "Section Break",
+   "label": "Assigned Work Places"
+  },
+  {
+   "fieldname": "places",
+   "fieldtype": "Table",
+   "options": "BS Employee Place",
+   "label": "Work Places"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes"
+  }
+ ],
+ "istable": 0,
+ "links": [],
+ "modified": "2026-12-28 16:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Buying Stock Logistics",
+ "name": "BS Employee",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HR Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HR User",
+   "share": 0,
+   "write": 1
+  }
+ ],
+ "sort_field": "employee_name",
+ "sort_order": "ASC",
+ "states": [],
+ "track_changes": 1,
+ "title_field": "employee_name"
+}
