@@ -1,0 +1,22 @@
+{
+ "app": "hrms",
+ "bg_color": "yellow",
+ "creation": "2026-12-28 15:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Desktop Icon",
+ "hidden": 0,
+ "icon": "package",
+ "icon_type": "Link",
+ "idx": 0,
+ "label": "Buying Stock Logistics",
+ "link_to": "Buying Stock Logistics",
+ "link_type": "Workspace Sidebar",
+ "modified": "2026-12-28 15:00:00.000000",
+ "modified_by": "Administrator",
+ "name": "Buying Stock Logistics",
+ "owner": "Administrator",
+ "parent_icon": "",
+ "restrict_removal": 0,
+ "roles": [],
+ "standard": 1
+}

@@ -1,0 +1,65 @@
+{
+ "app": "hrms",
+ "charts": [
+  {
+   "chart_name": "Drive Roles Overview",
+   "label": "Drive Roles Overview"
+  }
+ ],
+ "content": "[{\"id\": \"drive_roles_chart_1\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Drive Roles Overview\", \"col\": 12}}, {\"id\": \"drive_roles_card_1\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Drive Roles Metric 1\", \"col\": 4}}, {\"id\": \"drive_roles_card_2\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Drive Roles Metric 2\", \"col\": 4}}, {\"id\": \"drive_roles_card_3\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Drive Roles Metric 3\", \"col\": 4}}]",
+ "creation": "2026-12-28 15:00:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "folder",
+ "idx": 0,
+ "indicator_color": "cyan",
+ "is_hidden": 0,
+ "label": "Drive Roles",
+ "links": [],
+ "modified": "2026-12-28 15:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Drive Roles",
+ "name": "Drive Roles",
+ "number_cards": [
+  {
+   "label": "Temp Metric 1",
+   "number_card_name": "Drive Roles Metric 1"
+  },
+  {
+   "label": "Temp Metric 2",
+   "number_card_name": "Drive Roles Metric 2"
+  },
+  {
+   "label": "Temp Metric 3",
+   "number_card_name": "Drive Roles Metric 3"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 20.0,
+ "shortcuts": [],
+ "sidebar_items": [
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "house",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Home",
+   "link_to": "Drive Roles",
+   "link_type": "Workspace",
+   "open_in_new_tab": 0,
+   "show_arrow": 0,
+   "type": "Link"
+  }
+ ],
+ "standard": 1,
+ "title": "Drive Roles",
+ "type": "Workspace"
+}

@@ -1,0 +1,65 @@
+{
+ "app": "hrms",
+ "charts": [
+  {
+   "chart_name": "Human Resources Overview",
+   "label": "Human Resources Overview"
+  }
+ ],
+ "content": "[{\"id\": \"human_resources_chart_1\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Human Resources Overview\", \"col\": 12}}, {\"id\": \"human_resources_card_1\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Human Resources Metric 1\", \"col\": 4}}, {\"id\": \"human_resources_card_2\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Human Resources Metric 2\", \"col\": 4}}, {\"id\": \"human_resources_card_3\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Human Resources Metric 3\", \"col\": 4}}]",
+ "creation": "2026-12-28 15:00:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "users",
+ "idx": 0,
+ "indicator_color": "orange",
+ "is_hidden": 0,
+ "label": "Human Resources",
+ "links": [],
+ "modified": "2026-12-28 15:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Human Resources",
+ "name": "Human Resources",
+ "number_cards": [
+  {
+   "label": "Temp Metric 1",
+   "number_card_name": "Human Resources Metric 1"
+  },
+  {
+   "label": "Temp Metric 2",
+   "number_card_name": "Human Resources Metric 2"
+  },
+  {
+   "label": "Temp Metric 3",
+   "number_card_name": "Human Resources Metric 3"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 50.0,
+ "shortcuts": [],
+ "sidebar_items": [
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "house",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Home",
+   "link_to": "Human Resources",
+   "link_type": "Workspace",
+   "open_in_new_tab": 0,
+   "show_arrow": 0,
+   "type": "Link"
+  }
+ ],
+ "standard": 1,
+ "title": "Human Resources",
+ "type": "Workspace"
+}

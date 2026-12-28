@@ -7,6 +7,9 @@ def after_install():
 	try:
 		print("Setting up Frappe HR...")
 		setup()
+		from hrms.custom_modules.setup import after_install as custom_modules_after_install
+
+		custom_modules_after_install()
 
 		click.secho("Thank you for installing Frappe HR!", fg="green")
 

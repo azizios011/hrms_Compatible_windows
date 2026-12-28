@@ -1,0 +1,22 @@
+{
+ "app": "hrms",
+ "bg_color": "cyan",
+ "creation": "2026-12-28 15:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Desktop Icon",
+ "hidden": 0,
+ "icon": "folder",
+ "icon_type": "Link",
+ "idx": 0,
+ "label": "Drive Roles",
+ "link_to": "Drive Roles",
+ "link_type": "Workspace Sidebar",
+ "modified": "2026-12-28 15:00:00.000000",
+ "modified_by": "Administrator",
+ "name": "Drive Roles",
+ "owner": "Administrator",
+ "parent_icon": "",
+ "restrict_removal": 0,
+ "roles": [],
+ "standard": 1
+}

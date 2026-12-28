@@ -1,0 +1,31 @@
+{
+ "cards": [
+  {
+   "card": "Sales Support Portal Metric 1"
+  },
+  {
+   "card": "Sales Support Portal Metric 2"
+  },
+  {
+   "card": "Sales Support Portal Metric 3"
+  }
+ ],
+ "charts": [
+  {
+   "chart": "Sales Support Portal Overview",
+   "width": "Full"
+  }
+ ],
+ "creation": "2026-12-28 15:00:00.000000",
+ "dashboard_name": "Sales Support Portal Dashboard",
+ "docstatus": 0,
+ "doctype": "Dashboard",
+ "idx": 0,
+ "is_default": 0,
+ "is_standard": 1,
+ "modified": "2026-12-28 15:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Sales Support Portal",
+ "name": "Sales Support Portal Dashboard",
+ "owner": "Administrator"
+}

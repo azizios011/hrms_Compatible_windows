@@ -1,0 +1,31 @@
+{
+ "cards": [
+  {
+   "card": "Human Resources Metric 1"
+  },
+  {
+   "card": "Human Resources Metric 2"
+  },
+  {
+   "card": "Human Resources Metric 3"
+  }
+ ],
+ "charts": [
+  {
+   "chart": "Human Resources Overview",
+   "width": "Full"
+  }
+ ],
+ "creation": "2026-12-28 15:00:00.000000",
+ "dashboard_name": "Human Resources Dashboard",
+ "docstatus": 0,
+ "doctype": "Dashboard",
+ "idx": 0,
+ "is_default": 0,
+ "is_standard": 1,
+ "modified": "2026-12-28 15:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Human Resources",
+ "name": "Human Resources Dashboard",
+ "owner": "Administrator"
+}

@@ -1,0 +1,31 @@
+{
+ "cards": [
+  {
+   "card": "System Framework Metric 1"
+  },
+  {
+   "card": "System Framework Metric 2"
+  },
+  {
+   "card": "System Framework Metric 3"
+  }
+ ],
+ "charts": [
+  {
+   "chart": "System Framework Overview",
+   "width": "Full"
+  }
+ ],
+ "creation": "2026-12-28 15:00:00.000000",
+ "dashboard_name": "System Framework Dashboard",
+ "docstatus": 0,
+ "doctype": "Dashboard",
+ "idx": 0,
+ "is_default": 0,
+ "is_standard": 1,
+ "modified": "2026-12-28 15:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "System Framework",
+ "name": "System Framework Dashboard",
+ "owner": "Administrator"
+}
