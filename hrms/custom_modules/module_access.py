@@ -127,3 +127,18 @@ def sync_user_module_access(doc, scope: str, base_roles: list[str]) -> None:
 	core_user.set("block_modules", [{"module": m} for m in sorted(new_blocked)])
 	core_user.flags.ignore_permissions = True
 	core_user.save()
+
+
+def check_app_permission() -> bool:
+	"""Hide the Frappe HR icon when all HRMS modules are blocked for the current user."""
+	from hrms.hr.utils import check_app_permission as base_check_app_permission
+
+	if not base_check_app_permission():
+		return False
+
+	if frappe.session.user == "Administrator":
+		return True
+
+	from frappe.boot import get_app_modules
+
+	return bool(get_app_modules("hrms"))
